@@ -1,0 +1,14 @@
+{
+  "name": "gymsense",
+  "version": "1.0.0",
+  "private": true,
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "description": "GymSense: Enhancing Gym Awareness Application",
+  "scripts": {
+    "build": "node scripts/build.js"
+  },
+  "author": "",
+  "license": "UNLICENSED"
+}

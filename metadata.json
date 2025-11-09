@@ -1,0 +1,7 @@
+{
+  "name": "GymSense: Enhancing Gym Awareness Application",
+  "description": "A sleek, modern gym application to log your workouts, track your progress over time with insightful charts, and generate personalized workout plans using the power of Gemini AI.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
